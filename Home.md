@@ -1,0 +1,3 @@
+Welcome to the magicdraftai wiki!
+
+The goal of this project is to create a better draft AI for Magic the Gathering through machine learning. The basic web interface is written using Django. Python also provides some powerful machine learning libraries that can be leveraged for easy development. It is currently equipped with a simple regression algorithm, but with more data a more complex system can be used.
